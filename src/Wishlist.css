@@ -1,0 +1,108 @@
+.wishlist-page{
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 60px 20px 80px;
+  text-align: center;
+}
+
+.wishlist-header h2{
+  margin: 0 0 8px;
+  font-size: 2rem;
+}
+
+.wishlist-header p{
+  margin: 0;
+  color: #555;
+  max-width: 520px;
+  margin-inline: auto;
+}
+
+.wishlist-empty{
+  margin-top: 40px;
+  padding: 32px 24px 36px;
+  border-radius: 24px;
+  background: rgba(255, 255, 255, 0.9);
+  box-shadow: 0 12px 32px rgba(0, 0, 0, 0.08);
+}
+
+.wishlist-empty-icon{
+  width: 64px;
+  height: 64px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 auto 16px;
+  background: rgba(228, 21, 177, 0.08);
+  color: rgb(228, 21, 177);
+  font-size: 1.6rem;
+}
+
+.wishlist-empty h3{
+  margin: 0 0 6px;
+  font-size: 1.3rem;
+}
+
+.wishlist-empty p{
+  margin: 0;
+  max-width: 520px;
+  margin-inline: auto;
+  color: #666;
+  font-size: 0.95rem;
+}
+
+.wishlist-cta-btn{
+  margin-top: 18px;
+  background-color: rgb(228, 21, 177);
+  color: #fff;
+  border: none;
+  border-radius: 999px;
+  padding: 10px 22px;
+  font-size: 0.95rem;
+  cursor: pointer;
+  transition: background-color 0.2s ease, transform 0.15s ease, box-shadow 0.15s ease;
+}
+
+.wishlist-cta-btn:hover{
+  background-color: rgb(205, 18, 159);
+  box-shadow: 0 8px 20px rgba(228, 21, 177, 0.35);
+  transform: translateY(-1px);
+}
+
+.wishlist-grid{
+  margin-top: 36px;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 24px;
+}
+
+.wishlist-delete-btn{
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  border: none;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: rgba(255, 255, 255, 0.95);
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.18);
+  cursor: pointer;
+  color: #c0392b;
+  font-size: 0.85rem;
+  z-index: 2;
+  transition: background-color 0.2s ease, transform 0.15s ease;
+}
+
+.wishlist-delete-btn:hover{
+  background-color: #ffe6e6;
+  transform: translateY(-1px);
+}
+
+@media (max-width: 768px){
+  .wishlist-page{
+    padding-top: 40px;
+  }
+}

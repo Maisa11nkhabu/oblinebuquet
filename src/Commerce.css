@@ -1,0 +1,264 @@
+.commerce-page {
+  padding: 40px 20px;
+  display: flex;
+  justify-content: center;
+}
+
+.reviews-page {
+  align-items: flex-start;
+}
+
+.reviews-shell {
+  width: min(1100px, 100%);
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.reviews-top {
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.08);
+  padding: 18px 24px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 14px;
+}
+
+.reviews-top h2 {
+  margin: 0 0 6px;
+}
+
+.reviews-top p {
+  margin: 0;
+  color: #444;
+}
+
+.review-stats {
+  min-width: 170px;
+  background: #f7f8fb;
+  border-radius: 10px;
+  padding: 10px 14px;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+}
+
+.review-stats strong {
+  font-size: 1.7rem;
+}
+
+.commerce-grid {
+  width: min(1100px, 100%);
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 20px;
+}
+
+.commerce-card {
+  width: min(760px, 100%);
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 12px 32px rgba(0, 0, 0, 0.08);
+  padding: 24px;
+}
+
+.commerce-card h2,
+.commerce-card h3 {
+  margin-top: 0;
+}
+
+.checkout-list {
+  list-style: none;
+  padding: 0;
+  margin: 20px 0;
+  border-top: 1px solid #ececec;
+}
+
+.checkout-list li {
+  display: flex;
+  justify-content: space-between;
+  border-bottom: 1px solid #ececec;
+  padding: 10px 0;
+}
+
+.checkout-total {
+  font-size: 1.1rem;
+  font-weight: 700;
+  margin: 8px 0 0;
+}
+
+.checkout-breakdown p {
+  margin: 4px 0;
+}
+
+.checkout-section-title {
+  margin: 6px 0 2px;
+  font-size: 1rem;
+}
+
+.commerce-form {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.commerce-form input,
+.commerce-form textarea,
+.commerce-form select {
+  border: 1px solid #d8d8d8;
+  border-radius: 8px;
+  padding: 10px 12px;
+  font-size: 0.95rem;
+}
+
+.commerce-form textarea {
+  min-height: 100px;
+  resize: vertical;
+}
+
+.inline-form {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  gap: 10px;
+}
+
+.commerce-btn {
+  border: none;
+  background: rgb(228, 21, 177);
+  color: #fff;
+  border-radius: 8px;
+  padding: 10px 14px;
+  cursor: pointer;
+  font-weight: 700;
+  transition: transform 0.15s ease, box-shadow 0.2s ease;
+}
+
+.product-outline-btn {
+  border: 1px solid rgb(228, 21, 177);
+  background: #fff;
+  color: rgb(228, 21, 177);
+  border-radius: 8px;
+  padding: 10px 12px;
+  cursor: pointer;
+  font-weight: 700;
+  transition: all 0.2s ease;
+}
+
+.commerce-btn:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 8px 18px rgba(228, 21, 177, 0.25);
+}
+
+.product-outline-btn:hover {
+  background: rgba(228, 21, 177, 0.08);
+}
+
+.commerce-btn:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.commerce-error {
+  color: #b1173f;
+  margin: 0;
+}
+
+.commerce-note {
+  margin: 0;
+  color: #374151;
+  font-size: 0.9rem;
+}
+
+.payment-method-row {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 10px;
+}
+
+.payment-option {
+  border: 1px solid #d8d8d8;
+  border-radius: 8px;
+  padding: 10px;
+  font-size: 0.9rem;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  cursor: pointer;
+}
+
+.payment-card-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 10px;
+}
+
+.code-row {
+  display: grid;
+  grid-template-columns: 1fr 110px;
+  gap: 10px;
+  align-items: center;
+}
+
+.code-row .product-outline-btn {
+  margin-top: 0;
+}
+
+.reviews-list {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin-top: 16px;
+  max-height: 420px;
+  overflow-y: auto;
+}
+
+.review-item {
+  border: 1px solid #ececec;
+  border-radius: 10px;
+  padding: 12px;
+  background: #fafbff;
+}
+
+.review-head {
+  display: flex;
+  justify-content: space-between;
+  gap: 8px;
+}
+
+.tracking-result {
+  margin-top: 16px;
+  padding: 14px;
+  border-radius: 10px;
+  background: #f7f7f7;
+}
+
+@media (max-width: 900px) {
+  .commerce-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .reviews-top {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .review-stats {
+    width: 100%;
+  }
+
+  .payment-method-row,
+  .payment-card-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .code-row {
+    grid-template-columns: 1fr;
+  }
+
+  .inline-form {
+    grid-template-columns: 1fr;
+  }
+}
